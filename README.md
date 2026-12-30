@@ -79,3 +79,7 @@ Open the log, find the line for the dialog that was left open, and add a `case` 
 ## Game version
 
 Written and used on Bannerlord v1.4.8 through v1.5.7. It is not tied to a version: if a later update renames a dialog, that dialog is left open and shows up in the log.
+
+## License
+
+[CC BY-NC 4.0](LICENSE.md). Share it and change it, credit Fief Eviction Notice, no commercial use.
